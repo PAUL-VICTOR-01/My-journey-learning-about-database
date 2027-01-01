@@ -73,7 +73,5 @@ Now I understand that it also involves controlling dependencies, protecting data
 
 The goal isn't to make every record independent. It's to establish the right relationships without introducing unnecessary dependencies.
 
----
 
-**NEXT PHASE →** Database Indexing & Query Performance
 
